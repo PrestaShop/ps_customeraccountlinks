@@ -6,7 +6,7 @@ Welcome your customers with their personal information displayed right on your f
 
 ## Compatibility
 
-PrestaShop: `1.7.4.0` or later
+PrestaShop: 8.2 or later
 
 ## Reporting issues
 
