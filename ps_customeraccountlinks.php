@@ -46,7 +46,7 @@ class Ps_Customeraccountlinks extends Module implements WidgetInterface
         $this->displayName = $this->trans('My Account block', [], 'Modules.Customeraccountlinks.Admin');
         $this->description = $this->trans('Welcome your customers with their personal information displayed right on your footer.', [], 'Modules.Customeraccountlinks.Admin');
 
-        $this->ps_versions_compliancy = ['min' => '1.7.4.0', 'max' => _PS_VERSION_];
+        $this->ps_versions_compliancy = ['min' => '8.2.0', 'max' => _PS_VERSION_];
 
         $this->templateFile = 'module:ps_customeraccountlinks/ps_customeraccountlinks.tpl';
     }
